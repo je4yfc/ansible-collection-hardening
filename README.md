@@ -12,12 +12,12 @@
 
 This collection provides battle tested hardening for:
 
-- macOS 26 Tahoe
+- macOS 27 Golden Gate and macOS 26 Tahoe
 - Linux operating systems:
   - CentOS Stream 9
   - AlmaLinux 8/9/10
   - Rocky Linux 8/9/10
-  - Debian 11/12/13
+  - Debian 12/13
   - Ubuntu 22.04/24.04/26.04
   - Amazon Linux (some roles supported)
   - Arch Linux (some roles supported)
@@ -31,7 +31,7 @@ This collection provides battle tested hardening for:
 
 The hardening is intended to be compliant with the Inspec DevSec Baselines:
 
-- <https://github.com/dev-sec/mac-baseline>
+- <https://github.com/je4yfc/dev-sec-mac-baseline>
 - <https://github.com/dev-sec/linux-baseline>
 - <https://github.com/dev-sec/mysql-baseline>
 - <https://github.com/dev-sec/nginx-baseline>

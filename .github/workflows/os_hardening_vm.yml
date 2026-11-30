@@ -49,14 +49,13 @@ jobs:
           - generic/ubuntu2204
           - alvistack/ubuntu-24.04
           # - alvistack/ubuntu-26.04 # no compatible test image
-          - generic/debian11
           - generic/debian12
           - cloud-image/debian-13
           - generic/opensuse15
           - generic/arch
     steps:
       - name: Checkout repo
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           path: ansible_collections/devsec/hardening
           submodules: true

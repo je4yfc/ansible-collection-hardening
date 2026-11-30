@@ -1,5 +1,53 @@
 # Changelog
 
+## [11.0.1](https://github.com/dev-sec/ansible-collection-hardening/tree/11.0.1) (2026-11-23)
+
+[Full Changelog](https://github.com/dev-sec/ansible-collection-hardening/compare/11.0.0...11.0.1)
+
+**Fixed bugs:**
+
+- Task "Ensure ssh service is started after disabling socket activation" fails [\#941](https://github.com/dev-sec/ansible-collection-hardening/issues/941) [[ssh_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/ssh_hardening)]
+- Reload removed socket dependencies before starting sshd [\#986](https://github.com/dev-sec/ansible-collection-hardening/pull/986) [[ssh_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/ssh_hardening)] ([little-spoon77](https://github.com/little-spoon77))
+
+**Merged pull requests:**
+
+- Migrate Renovate config [\#1001](https://github.com/dev-sec/ansible-collection-hardening/pull/1001) ([renovate[bot]](https://github.com/apps/renovate))
+- update community.mysql dependency in galaxy.yml [\#993](https://github.com/dev-sec/ansible-collection-hardening/pull/993) ([z-bsod](https://github.com/z-bsod))
+- Update dependency aar-doc to v2.4.0 [\#990](https://github.com/dev-sec/ansible-collection-hardening/pull/990) ([renovate[bot]](https://github.com/apps/renovate))
+
+## [11.0.0](https://github.com/dev-sec/ansible-collection-hardening/tree/11.0.0) (2026-09-29)
+
+[Full Changelog](https://github.com/dev-sec/ansible-collection-hardening/compare/10.6.0...11.0.0)
+
+**Implemented enhancements:**
+
+- Remove requirement for minimum password age [\#975](https://github.com/dev-sec/ansible-collection-hardening/pull/975) [[os_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/os_hardening)] ([schurzi](https://github.com/schurzi))
+- Deprecate Debian 11 support [\#971](https://github.com/dev-sec/ansible-collection-hardening/pull/971) [[mysql_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/mysql_hardening)] [[os_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/os_hardening)] [[ssh_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/ssh_hardening)] [[nginx_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/nginx_hardening)] ([schurzi](https://github.com/schurzi))
+
+**Fixed bugs:**
+
+- Problem with  os\_always\_ignore\_users --\> template error while templating string: no test named 'in' [\#785](https://github.com/dev-sec/ansible-collection-hardening/issues/785)
+
+**Merged pull requests:**
+
+- Update dependency molecule-plugins to v26.9.28 [\#988](https://github.com/dev-sec/ansible-collection-hardening/pull/988) ([renovate[bot]](https://github.com/apps/renovate))
+- Update dependency molecule to v26.9.0 [\#983](https://github.com/dev-sec/ansible-collection-hardening/pull/983) ([renovate[bot]](https://github.com/apps/renovate))
+- Update ansible/ansible-lint digest to e7f397a [\#982](https://github.com/dev-sec/ansible-collection-hardening/pull/982) ([renovate[bot]](https://github.com/apps/renovate))
+- Update dependency ansible-core to v2.21.4 [\#981](https://github.com/dev-sec/ansible-collection-hardening/pull/981) ([renovate[bot]](https://github.com/apps/renovate))
+- Update dependency ubuntu to v26 [\#978](https://github.com/dev-sec/ansible-collection-hardening/pull/978) [[mysql_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/mysql_hardening)] [[os_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/os_hardening)] [[ssh_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/ssh_hardening)] [[nginx_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/nginx_hardening)] ([renovate[bot]](https://github.com/apps/renovate))
+- Update dependency molecule-plugins to v26 [\#974](https://github.com/dev-sec/ansible-collection-hardening/pull/974) ([renovate[bot]](https://github.com/apps/renovate))
+- Update actions/setup-python action to v7 [\#973](https://github.com/dev-sec/ansible-collection-hardening/pull/973) [[mysql_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/mysql_hardening)] [[os_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/os_hardening)] [[ssh_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/ssh_hardening)] [[nginx_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/nginx_hardening)] ([renovate[bot]](https://github.com/apps/renovate))
+- Update actions/labeler action to v7 [\#972](https://github.com/dev-sec/ansible-collection-hardening/pull/972) ([renovate[bot]](https://github.com/apps/renovate))
+- Update dependency docker to v7.2.0 [\#968](https://github.com/dev-sec/ansible-collection-hardening/pull/968) ([renovate[bot]](https://github.com/apps/renovate))
+- Update actions/labeler action to v6.2.0 [\#967](https://github.com/dev-sec/ansible-collection-hardening/pull/967) ([renovate[bot]](https://github.com/apps/renovate))
+- Update dependency ansible-core to v2.21.1 \[SECURITY\] [\#961](https://github.com/dev-sec/ansible-collection-hardening/pull/961) ([renovate[bot]](https://github.com/apps/renovate))
+- Update WyriHaximus/github-action-get-previous-tag digest to 83f26fe [\#959](https://github.com/dev-sec/ansible-collection-hardening/pull/959) ([renovate[bot]](https://github.com/apps/renovate))
+- Update dependency molecule to v26.8.0 [\#958](https://github.com/dev-sec/ansible-collection-hardening/pull/958) ([renovate[bot]](https://github.com/apps/renovate))
+- Update ansible/ansible-lint digest to 665d9e0 [\#957](https://github.com/dev-sec/ansible-collection-hardening/pull/957) ([renovate[bot]](https://github.com/apps/renovate))
+- Update actions/checkout action to v7 [\#954](https://github.com/dev-sec/ansible-collection-hardening/pull/954) [[mysql_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/mysql_hardening)] [[os_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/os_hardening)] [[ssh_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/ssh_hardening)] [[nginx_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/nginx_hardening)] ([renovate[bot]](https://github.com/apps/renovate))
+- Update dev-sec/.github digest to 5626f3e [\#951](https://github.com/dev-sec/ansible-collection-hardening/pull/951) ([renovate[bot]](https://github.com/apps/renovate))
+- Update dependency python to 3.14 [\#904](https://github.com/dev-sec/ansible-collection-hardening/pull/904) [[mysql_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/mysql_hardening)] [[os_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/os_hardening)] [[ssh_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/ssh_hardening)] [[nginx_hardening](https://github.com/dev-sec/ansible-collection-hardening/labels/nginx_hardening)] ([renovate[bot]](https://github.com/apps/renovate))
+
 ## [10.6.0](https://github.com/dev-sec/ansible-collection-hardening/tree/10.6.0) (2026-05-26)
 
 [Full Changelog](https://github.com/dev-sec/ansible-collection-hardening/compare/10.5.2...10.6.0)

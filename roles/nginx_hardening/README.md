@@ -22,7 +22,7 @@ It works with the following nginx-roles, including, but not limited to:
 - Ubuntu
   - jammy, noble, resolute
 - Debian
-  - trixie, bookworm, bullseye
+  - trixie, bookworm
 - Amazon
 
 ## Role Variables
